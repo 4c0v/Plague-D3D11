@@ -1,5 +1,14 @@
 My again little port from OpenGL to DirectX11 2.0 but for Black Plague 
 
+
+Game doesn't look much different unlike Overture since I can only translates the game lighting via shim and I tried to rewrite the game own light shaders but that still didn't give much of a difference so I call it quits from here
+
+`Water`
+  ![Water](screenshots/Final2.0.png)
+  
+  `Start`
+  ![Start](screenshots/Final.png)
+
 Fixed bloom and finally it looks a little better
 shim creating a D3D11 device on my RTX 3070 at feature level 11_0 and a 1920x1080 swap chain, the game still thinks it's talking to OpenGL but every draw goes through D3D11
 
